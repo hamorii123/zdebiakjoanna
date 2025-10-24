@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lista Zadań</title>
+<link rel="stylesheet" href="styl.css">
+</head>
+<body>
+<div class="container">
+    <h1>Lista Zadań</h1>
+    <input type="text" class="search-input" id="searchInput" placeholder="Wyszukaj zadanie...">
+    <ul class="task-list" id="taskList"></ul>
+    <div class="add-task-container">
+        <input type="text" class="task-input" id="newTaskInput" placeholder="Dodaj nowe zadanie...">
+        <input type="date" class="date-input" id="dueDateInput">
+        <button class="add-btn" id="addTaskBtn">Dodaj zadanie</button>
+    </div>
+    <div class="error-message" id="errorMessage"></div>
+</div>
+
+<script src="test.js"></script>
+</body>
+</html>
