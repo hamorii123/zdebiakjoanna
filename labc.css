@@ -1,0 +1,47 @@
+body { font-family: sans-serif; }
+.grid {
+  display: grid;
+  grid-template-columns: 350px 350px;
+  grid-template-rows: 320px 320px;
+  gap: 20px;
+  padding: 20px;
+  max-width: 800px;
+  background-color: #CC99CC;
+}
+.item { background: #FFCCFF; padding: 10px; border-radius: 7px; box-shadow: 0 2px 7px #c9c9c9;}
+/* .puzzle-area {
+  display: grid;
+  grid-template-columns: repeat(4, 60px);
+  grid-template-rows: repeat(4, 60px);
+  gap: 2px;
+  min-width: 250px; min-height: 250px;
+  border: 1px solid #ddd;
+  background: #fff;
+  margin-top: 5px;
+  
+} */
+ .puzzle-area {
+  display: grid;
+  grid-template-columns: repeat(4, 60px);
+  grid-template-rows: repeat(4, 60px);
+  gap: 2px;
+  width: fit-content;
+  border: 1px solid #ddd;
+  background: #FFCCFF;
+  margin: 10px auto;
+  justify-content: center;
+  align-content: center;
+}
+.item {
+  text-align: center;
+}
+.slot, .puzzle-piece {
+  width: 60px; height: 60px;
+  display: flex; align-items: center; justify-content: center;
+  border: 1px dashed #bbb;
+  background: #eee;
+  box-sizing: border-box;
+  transition: border 0.25s;
+}
+.puzzle-piece { cursor: grab; border: 1px solid #222; background: #f9f9fb;}
+.slot { background: #f1f1f7; }

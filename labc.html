@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Puzzle z mapą - wersja grid</title>
+  <link rel="stylesheet" href="labc.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <!-- <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script> -->
+  <script src="https://unpkg.com/leaflet-image/leaflet-image.js"></script>
+  <!-- <button onclick="notifyWin()">Test powiadomienia</button> -->
+
+</head>
+<body>
+  <div class="grid">
+    <div class="item" id="top-left">
+      <div id="map" style="width: 320px; height: 240px;"></div>
+      <button id="locationBtn">Moja lokalizacja</button>
+      <button id="mapExportBtn">Pobierz mapę</button>
+    </div>
+    <div class="item" id="top-right">
+      <div id="raster-placeholder">
+        <canvas id="raster-canvas" width="320" height="240" style="border:1px solid #888"></canvas>
+      </div>
+    </div>
+    <div class="item" id="bottom-left">
+      <h3>Stół z puzzlami</h3>
+      <div id="puzzle-table" class="puzzle-area"></div>
+    </div>
+    <div class="item" id="bottom-right">
+      <h3>Układanka</h3>
+      <div id="puzzle-board" class="puzzle-area"></div>
+    </div>
+  </div>
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="labc.js"></script>
+</body>
+</html>
