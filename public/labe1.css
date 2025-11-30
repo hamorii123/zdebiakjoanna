@@ -1,0 +1,109 @@
+/* RESET */
+* { box-sizing: border-box; margin:0; padding:0; }
+html, body { height:100%; }
+
+/* BODY + FLEX DO STOPKI */
+body {
+  display:flex;
+  flex-direction:column;
+  min-height:100vh;
+  font-family:'Roboto', sans-serif;
+  background-image:url("pajak2.png");
+  background-size: cover;
+  background-repeat:no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  color:#ddd;
+}
+
+/* KONTAINER Z HEADER + TREŚĆ */
+.wrapper {
+  display:flex;
+  flex:1; /* wypełnia przestrzeń między header a footer */
+}
+
+/* LEWY PANEL (HEADER) */
+header {
+  width:250px;
+  background:rgba(10,10,10,0.95);
+  border-right:3px solid #e60000;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:flex-start;
+  padding:40px 20px;
+  text-align:center;
+}
+header::before {
+  content: "";
+  display: block;
+  width: 120px;
+  height: 120px;
+  background-image: url("pajaklogo.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin-bottom: 15px;
+}
+
+header h1 {
+  color:#e60000;
+  font-size:2.2rem;
+  text-transform:uppercase;
+  letter-spacing:2px;
+  margin-bottom:10px;
+}
+header p {
+  color:#aaa;
+  font-style:italic;
+  font-size:0.9rem;
+}
+
+/* PRAWA STRONA (TREŚĆ) */
+.main-wrapper {
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  padding:40px;
+  gap:40px;
+}
+
+/* SEKCJE */
+section {
+  background: rgba(20,20,20,0.9);
+  border:1px solid #333;
+  border-radius:10px;
+  padding:30px;
+  box-shadow:0 0 20px rgba(255,0,0,0.1);
+}
+section:hover {
+  transform:translateY(-5px);
+  box-shadow:0 0 40px rgba(255,0,0,0.3);
+}
+
+/* NAGŁÓWKI */
+h2 { color:#e60000; border-bottom:2px solid #e60000; padding-bottom:5px; margin-bottom:15px; }
+h3 { color:#ff4444; margin:15px 0 10px; }
+p { color:#ccc; line-height:1.8; margin-bottom:10px; }
+ul { list-style:none; padding:0; margin:0; }
+ul li { background:#222; padding:10px; margin:6px 0; border-left:4px solid #e60000; transition:0.3s; }
+ul li:hover { background:#333; }
+
+/* STOPKA */
+footer {
+  background: rgba(10,10,10,0.95);
+  color:#888;
+  text-align:center;
+  padding:20px;
+  border-top:2px solid #e60000;
+  width:100%;
+  flex-shrink:0;
+}
+
+/* RESPONSYWNOŚĆ */
+@media(max-width:900px){
+  body{ flex-direction:column; }
+  header{ width:100%; border-right:none; border-bottom:3px solid #e60000; }
+  .wrapper{ flex-direction:column; }
+  .main-wrapper{ padding:20px; }
+}
